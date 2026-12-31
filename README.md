@@ -39,5 +39,3 @@ If Windows blocks the script, run this instead:
 ## Symbols
 `@` you, `M` monster, `$` treasure, `K` key, `E` exit, `+` potion
 
-## AI use
-The game design and code were made with AI help (Claude wrote most of the code).
